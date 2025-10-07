@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>NSP Part Co., Ltd. — โรงกลึงเหล็ก</title>
+  <meta name="description" content="NSP Part Co., Ltd. ให้บริการงานกลึงโลหะและผลิตชิ้นส่วนเหล็กคุณภาพสูงด้วยเครื่อง CNC และทีมช่างผู้เชี่ยวชาญ" />
+  <!-- Tailwind CDN for quick prototyping -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--accent:#0f766e}
+    body{font-family: 'Kanit', sans-serif}
+    .accent{color:var(--accent)}
+    .btn-accent{background:var(--accent)}
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+  <!-- Header -->
+  <header class="bg-white shadow-sm sticky top-0 z-40">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-12 h-12 bg-gradient-to-br from-slate-800 to-slate-600 rounded-lg flex items-center justify-center text-white font-bold">NSP</div>
+        <div>
+          <a href="#home" class="text-lg font-semibold">NSP Part Co., Ltd.</a>
+          <div class="text-sm text-gray-500">Precision Machining &amp; Steel Parts</div>
+        </div>
+      </div>
+      <nav class="hidden md:flex items-center gap-6 text-sm">
+        <a href="#services" class="hover:underline">บริการ</a>
+        <a href="#portfolio" class="hover:underline">ผลงาน</a>
+        <a href="#about" class="hover:underline">เกี่ยวกับเรา</a>
+        <a href="#contact" class="hover:underline">ติดต่อ</a>
+      </nav>
+      <div class="md:hidden"> <!-- Mobile menu placeholder -->
+        <button id="menuBtn" class="p-2 rounded-md hover:bg-gray-100">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="bg-gradient-to-r from-white via-slate-50 to-white">
+    <div class="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-bold leading-tight">NSP Part — ผู้เชี่ยวชาญด้านการกลึงและผลิตชิ้นส่วนเหล็ก</h1>
+        <p class="mt-4 text-gray-600">บริการงานกลึงด้วยเครื่องจักรทันสมัย (CNC Lathe, Milling) ผลิตชิ้นส่วนตามแบบ รับงานจำนวนเล็กถึงจำนวนมาก พร้อมการตรวจสอบคุณภาพตามมาตรฐาน</p>
+        <div class="mt-6 flex gap-4">
+          <a href="#contact" class="btn-accent text-white px-4 py-2 rounded shadow hover:brightness-90">ขอใบเสนอราคา</a>
+          <a href="#services" class="px-4 py-2 rounded border border-gray-200 hover:shadow-sm">ดูบริการของเรา</a>
+        </div>
+        <ul class="mt-6 space-y-2 text-sm text-gray-600">
+          <li>• CNC Turning / Milling</li>
+          <li>• งานกลึงความเที่ยงตรงสูง (Tolerance ±0.01 mm)</li>
+          <li>• วัสดุ: เหล็ก, สแตนเลส, อลูมิเนียม, ทองเหลือง</li>
+        </ul>
+      </div>
+      <div class="flex justify-center">
+        <div class="w-full max-w-md bg-white rounded-lg shadow p-4">
+          <img src="http://www.nsppart.com/wp-content/uploads/2019/08/frontech_slide1-1349x540.png" alt="CNC Machine" class="rounded">
+          <div class="mt-3 text-sm text-gray-500">เครื่อง CNC ความแม่นยำสูง กำลังการผลิตเชิงอุตสาหกรรม</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="max-w-6xl mx-auto px-6 py-12">
+    <h2 class="text-2xl font-semibold">บริการของเรา</h2>
+    <p class="text-gray-600 mt-2">งานกลึงและผลิตชิ้นส่วนโลหะตามแบบ พร้อมการตรวจสอบคุณภาพ</p>
+
+    <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <div class="p-5 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">CNC Turning</h3>
+        <p class="text-sm text-gray-600 mt-2">บริการกลึงด้วยเครื่อง CNC ตัดเฉือนชิ้นส่วนต่าง ๆ ตามแบบ</p>
+      </div>
+      <div class="p-5 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">CNC Milling</h3>
+        <p class="text-sm text-gray-600 mt-2">การกัดด้วยความเที่ยงตรงสูงสำหรับชิ้นส่วนที่มีรายละเอียดซับซ้อน</p>
+      </div>
+      <div class="p-5 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">งานกลึงแมนนวลและงานพิเศษ</h3>
+        <p class="text-sm text-gray-600 mt-2">รับงานซ่อมดัดแปลงและงานตามตัวอย่างจริง</p>
+      </div>
+      <div class="p-5 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">การประกอบและตรวจสอบคุณภาพ</h3>
+        <p class="text-sm text-gray-600 mt-2">QC พร้อมรายงานมาตรฐาน ระบุขนาดและรูปทรงตาม tolerance ที่กำหนด</p>
+      </div>
+      <div class="p-5 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">ออกแบบสำหรับการผลิต</h3>
+        <p class="text-sm text-gray-600 mt-2">ให้คำปรึกษาออกแบบชิ้นส่วนเพื่อให้ผลิตง่ายและลดต้นทุน</p>
+      </div>
+      <div class="p-5 bg-white rounded-lg shadow-sm">
+        <h3 class="font-semibold">บริการตัดเฉือนวัสดุหลากหลาย</h3>
+        <p class="text-sm text-gray-600 mt-2">รองรับเหล็กกล้า สแตนเลส อลูมิเนียม ทองเหลือง ฯลฯ</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio -->
+  <section id="portfolio" class="bg-white/50 py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-semibold">ผลงานตัวอย่าง</h2>
+      <p class="text-gray-600 mt-2">ตัวอย่างชิ้นงานและโปรเจกต์ที่ผ่านการผลิต</p>
+      <div class="mt-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="rounded overflow-hidden shadow-sm bg-white">
+          <img src="http://www.nsppart.com/wp-content/uploads/2019/08/5.png" alt="part1" class="w-full h-48 object-cover">
+          <div class="p-3 text-sm">ชิ้นส่วนเพลาขับ — ความเที่ยงตรงสูง</div>
+        </div>
+        <div class="rounded overflow-hidden shadow-sm bg-white">
+          <img src="http://www.nsppart.com/wp-content/uploads/2019/08/coppy-4.png" alt="part2" class="w-full h-48 object-cover">
+          <div class="p-3 text-sm">แผ่นเหล็กเจาะและกลึง</div>
+        </div>
+        <div class="rounded overflow-hidden shadow-sm bg-white">
+          <img src="http://www.nsppart.com/wp-content/uploads/2019/08/coppy-3.png" alt="part3" class="w-full h-48 object-cover">
+          <div class="p-3 text-sm">แบริ่งและฟิตติ้งฝังตัว</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="max-w-6xl mx-auto px-6 py-12">
+    <div class="grid md:grid-cols-2 gap-6 items-center">
+      <div>
+        <h2 class="text-2xl font-semibold">เกี่ยวกับ NSP Part</h2>
+        <p class="text-gray-600 mt-3">NSP Part ก่อตั้งขึ้นด้วยความมุ่งมั่นในการให้บริการผลิตชิ้นส่วนโลหะคุณภาพสูง เรามีเครื่องจักรและอุปกรณ์ที่ทันสมัย พร้อมทีมช่างผู้มีประสบการณ์ด้านการกลึงและการตรวจสอบคุณภาพ</p>
+        <ul class="mt-4 text-sm text-gray-600 space-y-2">
+          <li>• ประสบการณ์การผลิตในอุตสาหกรรมยานยนต์และเครื่องจักร</li>
+          <li>• มาตรฐานการตรวจสอบเพื่อให้ได้ตามข้อกำหนดลูกค้า</li>
+          <li>• รับออกแบบและให้คำปรึกษาเพื่อลดต้นทุนการผลิต</li>
+        </ul>
+      </div>
+      <div>
+        <div class="bg-white p-4 rounded-lg shadow-sm">
+          <h3 class="font-semibold">ข้อมูลเทคนิคเบื้องต้น</h3>
+          <table class="w-full text-sm mt-3">
+            <tr class="border-t"><td class="py-2 font-medium">เครื่องจักรหลัก</td><td class="py-2">CNC Lathe, CNC Milling, Manual Lathe</td></tr>
+            <tr class="border-t"><td class="py-2 font-medium">Tolerance</td><td class="py-2">ถึง ±0.01 mm (ตามข้อกำหนด)</td></tr>
+            <tr class="border-t"><td class="py-2 font-medium">วัสดุ</td><td class="py-2">Steel / Stainless / Aluminum / Brass</td></tr>
+            <tr class="border-t"><td class="py-2 font-medium">ความสามารถ</td><td class="py-2">รับงานล็อตเล็กถึงล็อตใหญ่, รับงาน OEM</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="bg-gradient-to-t from-white to-slate-50 py-12">
+    <div class="max-w-6xl mx-auto px-6">
+      <h2 class="text-2xl font-semibold">ติดต่อเรา</h2>
+      <p class="text-gray-600 mt-2">ส่งข้อมูลแบบฟอร์มหรือโทรหาเราเพื่อขอใบเสนอราคา</p>
+
+      <div class="mt-6 grid md:grid-cols-2 gap-6">
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <form action="#" onsubmit="event.preventDefault(); alert('ฟอร์มถูกส่ง (ทดสอบ) — ปรับเป็นการเชื่อม API/อีเมลตามต้องการ');">
+            <label class="block text-sm font-medium">ชื่อ/บริษัท</label>
+            <input required class="mt-1 w-full border rounded px-3 py-2" placeholder="ชื่อหรือนามบริษัท" />
+
+            <label class="block text-sm font-medium mt-3">อีเมล</label>
+            <input type="email" required class="mt-1 w-full border rounded px-3 py-2" placeholder="you@example.com" />
+
+            <label class="block text-sm font-medium mt-3">เบอร์ติดต่อ</label>
+            <input class="mt-1 w-full border rounded px-3 py-2" placeholder="+66 8x-xxx-xxxx" />
+
+            <label class="block text-sm font-medium mt-3">รายละเอียดงาน / ไฟล์แนบ (link)</label>
+            <textarea class="mt-1 w-full border rounded px-3 py-2" rows="4" placeholder="รายละเอียด เช่น จำนวน วัสดุ ขนาด หรือลิงก์ไฟล์ CAD"></textarea>
+
+            <div class="mt-4 flex gap-3">
+              <button type="submit" class="btn-accent text-white px-4 py-2 rounded">ส่งข้อความ</button>
+              <a href="tel:+66000000000" class="px-4 py-2 rounded border">โทร: 084-557-2333 (คุณประหยัด ) 090-103-3451 (คุณ ณรงค์กร)</a>
+            </div>
+          </form>
+        </div>
+
+        <div class="bg-white p-6 rounded-lg shadow-sm">
+          <h3 class="font-semibold">ที่อยู่</h3>
+          <p class="text-sm text-gray-600 mt-2">โรงงาน NSP Part Co., Ltd.<br>เลขที่ 104 /84 หมู่ที่ 12 ตำบล บางปลา อำเภอบางพลี สมุทรปราการ 10540<br>เวลาให้บริการ: จันทร์–เสาร์ 08:00–17:00</p>
+
+          <div class="mt-4">
+            <h4 class="font-medium">อีเมล</h4>
+            <div class="text-sm text-gray-600">narongkorn_s@hotmail.com , narongkorn@nsppart.com</div>
+            <h4 class="font-medium mt-3">ติดต่อสอบถาม</h4>
+            <div class="text-sm text-gray-600">084-557-2333 (คุณประหยัด ) 090-103-3451 (คุณ ณรงค์กร)</div>
+          </div>
+           <h4 class="font-medium mt-3">สั่งซื้อ</h4>
+            <div class="text-sm text-gray-600">02-174-1632,090-103-3451 (คุณ ณรงค์กร)</div>
+          </div>
+
+          <div class="mt-6">
+            <iframe class="w-full h-40 rounded" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3878.700241504673!2d100.71696980000004!3d13.553971199999994!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x311d5b89d2241f91%3A0x4c44db3c806a11e0!2zTlNQIFBBUlQgQ08uLCBMVEQgfCDguJrguIjguIEuIOC5gOC4reC5h-C4meC5gOC4reC4quC4nuC4tSDguJ7guLLguKPguYzguJc!5e0!3m2!1sth!2sth!4v1759817148737!5m2!1sth!2sth" aria-hidden="false"></iframe>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-white border-t mt-12">
+    <div class="max-w-6xl mx-auto px-6 py-6 flex flex-col md:flex-row items-center justify-between text-sm text-gray-600">
+      <div>© <span id="year"></span> NSP Part Co., Ltd. — All rights reserved.</div>
+      <div class="mt-3 md:mt-0">Designed by NSP Part • ติดต่อ: narongkorn@nsppart.com</div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+    // Mobile menu (simple toggle)
+    const menuBtn = document.getElementById('menuBtn');
+    menuBtn?.addEventListener('click', ()=>{
+      alert('เมนูมือถือ: สามารถเพิ่มเมนูแบบเต็มโดยใช้ JavaScript/CSS เพิ่มเติมได้');
+    });
+  </script>
+</body>
+</html>
